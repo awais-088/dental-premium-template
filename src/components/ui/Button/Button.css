@@ -1,0 +1,142 @@
+.premium-button {
+  position: relative;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 18px 34px;
+
+  border: none;
+
+  border-radius: 999px;
+
+  cursor: pointer;
+
+  overflow: hidden;
+
+  font-size: 17px;
+
+  font-weight: 700;
+
+  transition: 0.4s;
+
+  backdrop-filter: blur(20px);
+}
+
+.primary {
+  background: linear-gradient(135deg, #0a84ff, #2563eb);
+
+  color: white;
+
+  box-shadow: 0 20px 50px rgba(37, 99, 235, 0.25);
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.65);
+
+  color: #0a84ff;
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+}
+
+.button-text {
+  position: relative;
+
+  z-index: 5;
+}
+
+.button-arrow {
+  position: relative;
+
+  z-index: 5;
+
+  transition: 0.35s;
+}
+
+.premium-button:hover .button-arrow {
+  transform: translateX(6px);
+}
+
+.button-shine {
+  position: absolute;
+
+  top: -150%;
+
+  left: -30%;
+
+  width: 60%;
+
+  height: 300%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.6),
+    transparent
+  );
+
+  transform: rotate(25deg);
+
+  transition: 0.8s;
+}
+
+.premium-button:hover .button-shine {
+  left: 180%;
+}
+.primary::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  border-radius: 999px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+
+  animation: buttonGlow 5s linear infinite;
+}
+.primary:hover {
+  box-shadow: 0 30px 80px rgba(37, 99, 235, 0.4);
+}
+
+.secondary:hover {
+  background: white;
+
+  color: #2563eb;
+}
+.premium-button {
+  animation: buttonFloat 5s ease-in-out infinite;
+}
+@keyframes buttonGlow {
+  0% {
+    transform: translateX(-120%);
+  }
+
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes buttonFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}

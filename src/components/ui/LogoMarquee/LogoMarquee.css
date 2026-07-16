@@ -1,0 +1,32 @@
+.logo-marquee {
+  overflow: hidden;
+  padding: 50px 0;
+}
+
+.logo-track {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.logo {
+  opacity: 0.6;
+  transition: 0.35s;
+}
+
+.logo:hover {
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
